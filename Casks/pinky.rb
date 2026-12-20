@@ -1,9 +1,9 @@
 cask "pinky" do
   arch arm: "arm64", intel: "amd64"
 
-  version "2026.1220.2"
-  sha256 arm:   "acbde3d210e1706fcec5d4572ce9fb0a8f76279d732b9c7dba605a9ecfb6d781",
-         intel: "8fa90f7d4b6006d24d495f7125d281313592b103a80fbf64a800f2ac70d4ba3b"
+  version "2026.1220.3"
+  sha256 arm:   "8bf4efac926a8ccb3484c0f0dabadff7fd8a86f1300f3092b07a9d0311c80d19",
+         intel: "445cd450399611b20dc3e3e54ce413e6abc00d760caeca7653274c716b79210e"
 
   url "https://github.com/DIYgod/pinky/releases/download/v#{version}/pinky-#{version}-darwin-#{arch}.zip"
   name "Pinky"
